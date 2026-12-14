@@ -1,0 +1,1277 @@
+{
+  "generatedAt": "2026-12-14T04:33:01.446Z",
+  "note": "Asset-to-narrative mapping. Category members come from CoinGecko categories (largest by market capitalisation, stablecoins and wrapped assets removed); curated lists are fixed. \"perp\" names the Pacifica perpetual market for the asset when one exists. Regenerate with pnpm curate:narratives.",
+  "narratives": [
+    {
+      "id": "ai-agents",
+      "name": "AI AGENTS",
+      "description": "Autonomous agents that trade, post, build and coordinate on their own tokens.",
+      "source": {
+        "kind": "coingecko-category",
+        "category": "ai-agents"
+      },
+      "assets": [
+        {
+          "id": "venice-token",
+          "symbol": "VVV",
+          "name": "Venice Token",
+          "image": "https://coin-images.coingecko.com/coins/images/54023/large/VVV_Token_Transparent.png?1741856877",
+          "marketCapRank": 60,
+          "perp": "VVV"
+        },
+        {
+          "id": "fetch-ai",
+          "symbol": "FET",
+          "name": "Artificial Superintelligence Alliance",
+          "image": "https://coin-images.coingecko.com/coins/images/5681/large/ASI.png?1719827289",
+          "marketCapRank": 144,
+          "perp": null
+        },
+        {
+          "id": "virtual-protocol",
+          "symbol": "VIRTUAL",
+          "name": "Virtuals Protocol",
+          "image": "https://coin-images.coingecko.com/coins/images/34057/large/LOGOMARK.png?1708356054",
+          "marketCapRank": 154,
+          "perp": "VIRTUAL"
+        },
+        {
+          "id": "kite-2",
+          "symbol": "KITE",
+          "name": "Kite",
+          "image": "https://coin-images.coingecko.com/coins/images/70426/large/KITE-ICON.png?1762328605",
+          "marketCapRank": 155,
+          "perp": null
+        },
+        {
+          "id": "origintrail",
+          "symbol": "TRAC",
+          "name": "OriginTrail",
+          "image": "https://coin-images.coingecko.com/coins/images/1877/large/TRAC.jpg?1696502873",
+          "marketCapRank": 241,
+          "perp": null
+        },
+        {
+          "id": "stp-network",
+          "symbol": "AWE",
+          "name": "AWE Network",
+          "image": "https://coin-images.coingecko.com/coins/images/8713/large/awe-network.jpg?1747816016",
+          "marketCapRank": 269,
+          "perp": null
+        },
+        {
+          "id": "elsa",
+          "symbol": "ELSA",
+          "name": "HeyElsa",
+          "image": "https://coin-images.coingecko.com/coins/images/71623/large/Red_circle_white_logo_512x512_%281%29.png?1768570174",
+          "marketCapRank": 470,
+          "perp": null
+        },
+        {
+          "id": "iotex",
+          "symbol": "IOTX",
+          "name": "IoTeX",
+          "image": "https://coin-images.coingecko.com/coins/images/3334/large/20250731-171811.png?1754021073",
+          "marketCapRank": 512,
+          "perp": null
+        },
+        {
+          "id": "holoworld",
+          "symbol": "HOLO",
+          "name": "Holoworld",
+          "image": "https://coin-images.coingecko.com/coins/images/68845/large/holo.png?1756787241",
+          "marketCapRank": 544,
+          "perp": null
+        },
+        {
+          "id": "ai-rig-complex",
+          "symbol": "ARC",
+          "name": "AI Rig Complex",
+          "image": "https://coin-images.coingecko.com/coins/images/52701/large/u312bPNA_400x400.jpg?1734044765",
+          "marketCapRank": 565,
+          "perp": null
+        }
+      ]
+    },
+    {
+      "id": "ai-infrastructure",
+      "name": "AI INFRASTRUCTURE",
+      "description": "Networks that train, serve, verify or pay for machine intelligence.",
+      "source": {
+        "kind": "coingecko-category",
+        "category": "artificial-intelligence"
+      },
+      "assets": [
+        {
+          "id": "near",
+          "symbol": "NEAR",
+          "name": "NEAR Protocol",
+          "image": "https://coin-images.coingecko.com/coins/images/10365/large/near.jpg?1696510367",
+          "marketCapRank": 23,
+          "perp": "NEAR"
+        },
+        {
+          "id": "bittensor",
+          "symbol": "TAO",
+          "name": "Bittensor",
+          "image": "https://coin-images.coingecko.com/coins/images/28452/large/ARUsPeNQ_400x400.jpeg?1696527447",
+          "marketCapRank": 43,
+          "perp": "TAO"
+        },
+        {
+          "id": "pieverse",
+          "symbol": "PIEVERSE",
+          "name": "Pieverse",
+          "image": "https://coin-images.coingecko.com/coins/images/68773/large/pieverse.png?1756546685",
+          "marketCapRank": 56,
+          "perp": null
+        },
+        {
+          "id": "internet-computer",
+          "symbol": "ICP",
+          "name": "Internet Computer",
+          "image": "https://coin-images.coingecko.com/coins/images/14495/large/Internet_Computer_logo.png?1696514180",
+          "marketCapRank": 69,
+          "perp": "ICP"
+        },
+        {
+          "id": "pearl-2",
+          "symbol": "PEARL",
+          "name": "Pearl",
+          "image": "https://coin-images.coingecko.com/coins/images/102173580/large/pearl.png?1780324634",
+          "marketCapRank": 83,
+          "perp": null
+        },
+        {
+          "id": "render-token",
+          "symbol": "RENDER",
+          "name": "Render",
+          "image": "https://coin-images.coingecko.com/coins/images/11636/large/rndr.png?1696511529",
+          "marketCapRank": 87,
+          "perp": null
+        },
+        {
+          "id": "grass",
+          "symbol": "GRASS",
+          "name": "Grass",
+          "image": "https://coin-images.coingecko.com/coins/images/40094/large/Grass.jpg?1725697048",
+          "marketCapRank": 129,
+          "perp": null
+        },
+        {
+          "id": "sentient",
+          "symbol": "SENT",
+          "name": "Sentient",
+          "image": "https://coin-images.coingecko.com/coins/images/70508/large/SENTIENT-Icon-BlushForce-L.png?1762267532",
+          "marketCapRank": 147,
+          "perp": null
+        },
+        {
+          "id": "unibase",
+          "symbol": "UB",
+          "name": "Unibase",
+          "image": "https://coin-images.coingecko.com/coins/images/69108/large/unibase.png?1757501820",
+          "marketCapRank": 149,
+          "perp": null
+        },
+        {
+          "id": "the-graph",
+          "symbol": "GRT",
+          "name": "The Graph",
+          "image": "https://coin-images.coingecko.com/coins/images/13397/large/Graph_Token.png?1696513159",
+          "marketCapRank": 166,
+          "perp": null
+        }
+      ]
+    },
+    {
+      "id": "depin",
+      "name": "DEPIN",
+      "description": "Decentralised physical infrastructure: wireless, sensors, storage, energy and mapping.",
+      "source": {
+        "kind": "coingecko-category",
+        "category": "depin"
+      },
+      "assets": [
+        {
+          "id": "bittensor",
+          "symbol": "TAO",
+          "name": "Bittensor",
+          "image": "https://coin-images.coingecko.com/coins/images/28452/large/ARUsPeNQ_400x400.jpeg?1696527447",
+          "marketCapRank": 43,
+          "perp": "TAO"
+        },
+        {
+          "id": "render-token",
+          "symbol": "RENDER",
+          "name": "Render",
+          "image": "https://coin-images.coingecko.com/coins/images/11636/large/rndr.png?1696511529",
+          "marketCapRank": 87,
+          "perp": null
+        },
+        {
+          "id": "beldex",
+          "symbol": "BDX",
+          "name": "Beldex",
+          "image": "https://coin-images.coingecko.com/coins/images/5111/large/Beldex.png?1696505631",
+          "marketCapRank": 88,
+          "perp": null
+        },
+        {
+          "id": "bittorrent",
+          "symbol": "BTT",
+          "name": "BitTorrent",
+          "image": "https://coin-images.coingecko.com/coins/images/22457/large/btt_logo.png?1696521780",
+          "marketCapRank": 105,
+          "perp": null
+        },
+        {
+          "id": "filecoin",
+          "symbol": "FIL",
+          "name": "Filecoin",
+          "image": "https://coin-images.coingecko.com/coins/images/12817/large/filecoin.png?1696512609",
+          "marketCapRank": 107,
+          "perp": null
+        },
+        {
+          "id": "grass",
+          "symbol": "GRASS",
+          "name": "Grass",
+          "image": "https://coin-images.coingecko.com/coins/images/40094/large/Grass.jpg?1725697048",
+          "marketCapRank": 129,
+          "perp": null
+        },
+        {
+          "id": "the-graph",
+          "symbol": "GRT",
+          "name": "The Graph",
+          "image": "https://coin-images.coingecko.com/coins/images/13397/large/Graph_Token.png?1696513159",
+          "marketCapRank": 166,
+          "perp": null
+        },
+        {
+          "id": "geodnet",
+          "symbol": "GEOD",
+          "name": "Geodnet",
+          "image": "https://coin-images.coingecko.com/coins/images/31608/large/Circular_White.png?1696530424",
+          "marketCapRank": 177,
+          "perp": null
+        },
+        {
+          "id": "zebec-network",
+          "symbol": "ZBCN",
+          "name": "Zebec Network",
+          "image": "https://coin-images.coingecko.com/coins/images/37052/large/zbcn.jpeg?1713168241",
+          "marketCapRank": 185,
+          "perp": null
+        },
+        {
+          "id": "jasmycoin",
+          "symbol": "JASMY",
+          "name": "JasmyCoin",
+          "image": "https://coin-images.coingecko.com/coins/images/13876/large/JASMY200x200.jpg?1696513620",
+          "marketCapRank": 188,
+          "perp": null
+        }
+      ]
+    },
+    {
+      "id": "memecoins",
+      "name": "MEMECOINS",
+      "description": "Attention assets. Culture priced in real time.",
+      "source": {
+        "kind": "coingecko-category",
+        "category": "meme-token"
+      },
+      "assets": [
+        {
+          "id": "dogecoin",
+          "symbol": "DOGE",
+          "name": "Dogecoin",
+          "image": "https://coin-images.coingecko.com/coins/images/5/large/dogecoin.png?1696501409",
+          "marketCapRank": 13,
+          "perp": "DOGE"
+        },
+        {
+          "id": "shiba-inu",
+          "symbol": "SHIB",
+          "name": "Shiba Inu",
+          "image": "https://coin-images.coingecko.com/coins/images/11939/large/shiba.png?1696511800",
+          "marketCapRank": 41,
+          "perp": "kSHIB"
+        },
+        {
+          "id": "pepe",
+          "symbol": "PEPE",
+          "name": "Pepe",
+          "image": "https://coin-images.coingecko.com/coins/images/29850/large/pepe-token.jpeg?1696528776",
+          "marketCapRank": 49,
+          "perp": "kPEPE"
+        },
+        {
+          "id": "ape-and-pepe",
+          "symbol": "APEPE",
+          "name": "Ape and Pepe",
+          "image": "https://coin-images.coingecko.com/coins/images/39614/large/APEPE_200.png?1723142351",
+          "marketCapRank": 114,
+          "perp": null
+        },
+        {
+          "id": "official-trump",
+          "symbol": "TRUMP",
+          "name": "Official Trump",
+          "image": "https://coin-images.coingecko.com/coins/images/53746/large/trump.png?1737171561",
+          "marketCapRank": 125,
+          "perp": "TRUMP"
+        },
+        {
+          "id": "spx6900",
+          "symbol": "SPX",
+          "name": "SPX6900",
+          "image": "https://coin-images.coingecko.com/coins/images/31401/large/centeredcoin_%281%29.png?1737048493",
+          "marketCapRank": 130,
+          "perp": null
+        },
+        {
+          "id": "pudgy-penguins",
+          "symbol": "PENGU",
+          "name": "Pudgy Penguins",
+          "image": "https://coin-images.coingecko.com/coins/images/52622/large/PUDGY_PENGUINS_PENGU_PFP.png?1733809110",
+          "marketCapRank": 139,
+          "perp": "PENGU"
+        },
+        {
+          "id": "bonk",
+          "symbol": "BONK",
+          "name": "Bonk",
+          "image": "https://coin-images.coingecko.com/coins/images/28600/large/bonk.jpg?1696527587",
+          "marketCapRank": 159,
+          "perp": "kBONK"
+        },
+        {
+          "id": "floki",
+          "symbol": "FLOKI",
+          "name": "FLOKI",
+          "image": "https://coin-images.coingecko.com/coins/images/16746/large/PNG_image.png?1696516318",
+          "marketCapRank": 183,
+          "perp": null
+        },
+        {
+          "id": "coco-2",
+          "symbol": "COCO",
+          "name": "coco",
+          "image": "https://coin-images.coingecko.com/coins/images/71124/large/%E6%9C%AA%E5%91%BD%E5%90%8D%E7%9A%84%E8%AE%BE%E8%AE%A1_%2821%29.png?1765893957",
+          "marketCapRank": 211,
+          "perp": null
+        }
+      ]
+    },
+    {
+      "id": "rwa",
+      "name": "REAL WORLD ASSETS",
+      "description": "Credit, treasuries, property and commodities brought on-chain.",
+      "source": {
+        "kind": "coingecko-category",
+        "category": "real-world-assets-rwa"
+      },
+      "assets": [
+        {
+          "id": "figure-heloc",
+          "symbol": "FIGR_HELOC",
+          "name": "Figure Heloc",
+          "image": "https://coin-images.coingecko.com/coins/images/68480/large/figure.png?1755863954",
+          "marketCapRank": 8,
+          "perp": null
+        },
+        {
+          "id": "chainlink",
+          "symbol": "LINK",
+          "name": "Chainlink",
+          "image": "https://coin-images.coingecko.com/coins/images/877/large/Chainlink_Logo_500.png?1760023405",
+          "marketCapRank": 17,
+          "perp": "LINK"
+        },
+        {
+          "id": "stellar",
+          "symbol": "XLM",
+          "name": "Stellar",
+          "image": "https://coin-images.coingecko.com/coins/images/100/large/fmpFRHHQ_400x400.jpg?1735231350",
+          "marketCapRank": 20,
+          "perp": null
+        },
+        {
+          "id": "quant-network",
+          "symbol": "QNT",
+          "name": "Quant",
+          "image": "https://coin-images.coingecko.com/coins/images/3370/large/5ZOu7brX_400x400.jpg?1696504070",
+          "marketCapRank": 45,
+          "perp": null
+        },
+        {
+          "id": "ondo-finance",
+          "symbol": "ONDO",
+          "name": "Ondo",
+          "image": "https://coin-images.coingecko.com/coins/images/26580/large/ONDO.png?1696525656",
+          "marketCapRank": 62,
+          "perp": null
+        },
+        {
+          "id": "algorand",
+          "symbol": "ALGO",
+          "name": "Algorand",
+          "image": "https://coin-images.coingecko.com/coins/images/4380/large/download.png?1696504978",
+          "marketCapRank": 68,
+          "perp": null
+        },
+        {
+          "id": "injective-protocol",
+          "symbol": "INJ",
+          "name": "Injective",
+          "image": "https://coin-images.coingecko.com/coins/images/12882/large/Other_200x200.png?1738782212",
+          "marketCapRank": 97,
+          "perp": null
+        },
+        {
+          "id": "xdce-crowd-sale",
+          "symbol": "XDC",
+          "name": "XDC Network",
+          "image": "https://coin-images.coingecko.com/coins/images/2912/large/xdc-icon.png?1696503661",
+          "marketCapRank": 98,
+          "perp": null
+        },
+        {
+          "id": "hash-2",
+          "symbol": "HASH",
+          "name": "Provenance Blockchain",
+          "image": "https://coin-images.coingecko.com/coins/images/66154/large/Hastra_Icon.png?1748497203",
+          "marketCapRank": 101,
+          "perp": null
+        },
+        {
+          "id": "kinesis-gold",
+          "symbol": "KAU",
+          "name": "Kinesis Gold",
+          "image": "https://coin-images.coingecko.com/coins/images/29788/large/kau-currency-ticker.png?1696528718",
+          "marketCapRank": 109,
+          "perp": null
+        }
+      ]
+    },
+    {
+      "id": "solana-ecosystem",
+      "name": "SOLANA ECOSYSTEM",
+      "description": "Assets native to Solana: the chain, its DeFi, its memes and its infrastructure.",
+      "source": {
+        "kind": "curated-list"
+      },
+      "assets": [
+        {
+          "id": "solana",
+          "symbol": "SOL",
+          "name": "Solana",
+          "image": "https://coin-images.coingecko.com/coins/images/4128/large/solana.png?1718769756",
+          "marketCapRank": 7,
+          "perp": "SOL"
+        },
+        {
+          "id": "jupiter-exchange-solana",
+          "symbol": "JUP",
+          "name": "Jupiter",
+          "image": "https://coin-images.coingecko.com/coins/images/34188/large/jup.png?1704266489",
+          "marketCapRank": 81,
+          "perp": "JUP"
+        },
+        {
+          "id": "raydium",
+          "symbol": "RAY",
+          "name": "Raydium",
+          "image": "https://coin-images.coingecko.com/coins/images/13928/large/PSigc4ie_400x400.jpg?1696513668",
+          "marketCapRank": 116,
+          "perp": null
+        },
+        {
+          "id": "pump-fun",
+          "symbol": "PUMP",
+          "name": "Pump.fun",
+          "image": "https://coin-images.coingecko.com/coins/images/67164/large/pump.jpg?1751949376",
+          "marketCapRank": 70,
+          "perp": "PUMP"
+        },
+        {
+          "id": "bonk",
+          "symbol": "BONK",
+          "name": "Bonk",
+          "image": "https://coin-images.coingecko.com/coins/images/28600/large/bonk.jpg?1696527587",
+          "marketCapRank": 158,
+          "perp": "kBONK"
+        },
+        {
+          "id": "jito-governance-token",
+          "symbol": "JTO",
+          "name": "Jito",
+          "image": "https://coin-images.coingecko.com/coins/images/33228/large/jto.png?1701137022",
+          "marketCapRank": 251,
+          "perp": null
+        },
+        {
+          "id": "pyth-network",
+          "symbol": "PYTH",
+          "name": "Pyth Network",
+          "image": "https://coin-images.coingecko.com/coins/images/31924/large/pyth.png?1701245725",
+          "marketCapRank": 110,
+          "perp": null
+        },
+        {
+          "id": "drift-protocol",
+          "symbol": "DRIFT",
+          "name": "Drift Protocol",
+          "image": "https://coin-images.coingecko.com/coins/images/37509/large/DRIFT.png?1715842607",
+          "marketCapRank": 1424,
+          "perp": null
+        },
+        {
+          "id": "kamino",
+          "symbol": "KMNO",
+          "name": "Kamino",
+          "image": "https://coin-images.coingecko.com/coins/images/35801/large/Kamino_200x200.png?1767944671",
+          "marketCapRank": 209,
+          "perp": null
+        },
+        {
+          "id": "dogwifcoin",
+          "symbol": "WIF",
+          "name": "dogwifhat",
+          "image": "https://coin-images.coingecko.com/coins/images/33566/large/dogwifhat.jpg?1702499428",
+          "marketCapRank": 213,
+          "perp": "WIF"
+        }
+      ]
+    },
+    {
+      "id": "defi",
+      "name": "DEFI",
+      "description": "Exchanges, lending, perpetuals and the protocols that route capital.",
+      "source": {
+        "kind": "coingecko-category",
+        "category": "decentralized-finance-defi"
+      },
+      "assets": [
+        {
+          "id": "hyperliquid",
+          "symbol": "HYPE",
+          "name": "Hyperliquid",
+          "image": "https://coin-images.coingecko.com/coins/images/50882/large/hyperliquid.jpg?1729431300",
+          "marketCapRank": 10,
+          "perp": "HYPE"
+        },
+        {
+          "id": "chainlink",
+          "symbol": "LINK",
+          "name": "Chainlink",
+          "image": "https://coin-images.coingecko.com/coins/images/877/large/Chainlink_Logo_500.png?1760023405",
+          "marketCapRank": 17,
+          "perp": "LINK"
+        },
+        {
+          "id": "bitway",
+          "symbol": "BTW",
+          "name": "Bitway",
+          "image": "https://coin-images.coingecko.com/coins/images/71205/large/BTW_Token_200x200.png?1786291907",
+          "marketCapRank": 24,
+          "perp": null
+        },
+        {
+          "id": "uniswap",
+          "symbol": "UNI",
+          "name": "Uniswap",
+          "image": "https://coin-images.coingecko.com/coins/images/12504/large/uniswap-logo.png?1720676669",
+          "marketCapRank": 34,
+          "perp": "UNI"
+        },
+        {
+          "id": "aave",
+          "symbol": "AAVE",
+          "name": "Aave",
+          "image": "https://coin-images.coingecko.com/coins/images/12645/large/aave-token-round.png?1720472354",
+          "marketCapRank": 52,
+          "perp": "AAVE"
+        },
+        {
+          "id": "ethena",
+          "symbol": "ENA",
+          "name": "Ethena",
+          "image": "https://coin-images.coingecko.com/coins/images/36530/large/ethena.png?1711701436",
+          "marketCapRank": 53,
+          "perp": "ENA"
+        },
+        {
+          "id": "rain",
+          "symbol": "RAIN",
+          "name": "Rain",
+          "image": "https://coin-images.coingecko.com/coins/images/69134/large/Rain_logo_1_.png?1762952191",
+          "marketCapRank": 57,
+          "perp": null
+        },
+        {
+          "id": "just",
+          "symbol": "JST",
+          "name": "JUST",
+          "image": "https://coin-images.coingecko.com/coins/images/11095/large/JUST.jpg?1696511035",
+          "marketCapRank": 58,
+          "perp": null
+        },
+        {
+          "id": "ondo-finance",
+          "symbol": "ONDO",
+          "name": "Ondo",
+          "image": "https://coin-images.coingecko.com/coins/images/26580/large/ONDO.png?1696525656",
+          "marketCapRank": 62,
+          "perp": null
+        },
+        {
+          "id": "aster-2",
+          "symbol": "ASTER",
+          "name": "Aster",
+          "image": "https://coin-images.coingecko.com/coins/images/69040/large/_ASTER.png?1757326782",
+          "marketCapRank": 63,
+          "perp": "ASTER"
+        }
+      ]
+    },
+    {
+      "id": "privacy",
+      "name": "PRIVACY",
+      "description": "Shielded transfers, confidential computation and private settlement.",
+      "source": {
+        "kind": "coingecko-category",
+        "category": "privacy-coins"
+      },
+      "assets": [
+        {
+          "id": "zcash",
+          "symbol": "ZEC",
+          "name": "Zcash",
+          "image": "https://coin-images.coingecko.com/coins/images/486/large/Brandmark-Yellow_%281%29.png?1785810558",
+          "marketCapRank": 11,
+          "perp": "ZEC"
+        },
+        {
+          "id": "monero",
+          "symbol": "XMR",
+          "name": "Monero",
+          "image": "https://coin-images.coingecko.com/coins/images/69/large/monero_logo.png?1696501460",
+          "marketCapRank": 15,
+          "perp": "XMR"
+        },
+        {
+          "id": "decred",
+          "symbol": "DCR",
+          "name": "Decred",
+          "image": "https://coin-images.coingecko.com/coins/images/329/large/dcr.png?1762890696",
+          "marketCapRank": 156,
+          "perp": null
+        },
+        {
+          "id": "mimblewimblecoin",
+          "symbol": "MWC",
+          "name": "MimbleWimbleCoin",
+          "image": "https://coin-images.coingecko.com/coins/images/9989/large/E5zZUXza_400x400.jpg?1696510026",
+          "marketCapRank": 207,
+          "perp": null
+        },
+        {
+          "id": "pirate-chain",
+          "symbol": "ARRR",
+          "name": "Pirate Chain",
+          "image": "https://coin-images.coingecko.com/coins/images/6905/large/Pirate_Chain.png?1696507223",
+          "marketCapRank": 473,
+          "perp": null
+        },
+        {
+          "id": "nockchain",
+          "symbol": "NOCK",
+          "name": "Nockchain",
+          "image": "https://coin-images.coingecko.com/coins/images/68474/large/GrCcG9N9_400x400.jpg?1755845184",
+          "marketCapRank": 507,
+          "perp": null
+        },
+        {
+          "id": "zano",
+          "symbol": "ZANO",
+          "name": "Zano",
+          "image": "https://coin-images.coingecko.com/coins/images/8370/large/Icon-App-512x512.png?1761825305",
+          "marketCapRank": 578,
+          "perp": null
+        },
+        {
+          "id": "verge",
+          "symbol": "XVG",
+          "name": "Verge",
+          "image": "https://coin-images.coingecko.com/coins/images/203/large/Verge_Coin_%28native%29_icon_200x200.jpg?1699220755",
+          "marketCapRank": 579,
+          "perp": null
+        },
+        {
+          "id": "epic-cash",
+          "symbol": "EPIC",
+          "name": "Epic Private Internet Cash",
+          "image": "https://coin-images.coingecko.com/coins/images/9520/large/Epic_Coin_NO_drop_shadow.png?1696509605",
+          "marketCapRank": 808,
+          "perp": null
+        },
+        {
+          "id": "zcoin",
+          "symbol": "FIRO",
+          "name": "Firo",
+          "image": "https://coin-images.coingecko.com/coins/images/479/large/firocoingecko.png?1696501734",
+          "marketCapRank": 1019,
+          "perp": null
+        }
+      ]
+    },
+    {
+      "id": "gaming",
+      "name": "GAMING",
+      "description": "Games, game chains and the economies inside them.",
+      "source": {
+        "kind": "coingecko-category",
+        "category": "gaming"
+      },
+      "assets": [
+        {
+          "id": "beam-2",
+          "symbol": "BEAM",
+          "name": "Beam",
+          "image": "https://coin-images.coingecko.com/coins/images/32417/large/cgicon.png?1747892021",
+          "marketCapRank": 136,
+          "perp": null
+        },
+        {
+          "id": "geodnet",
+          "symbol": "GEOD",
+          "name": "Geodnet",
+          "image": "https://coin-images.coingecko.com/coins/images/31608/large/Circular_White.png?1696530424",
+          "marketCapRank": 177,
+          "perp": null
+        },
+        {
+          "id": "gmt-token",
+          "symbol": "GOMINING",
+          "name": "GoMining Token",
+          "image": "https://coin-images.coingecko.com/coins/images/15662/large/GoMining_Logo.webp?1769225542",
+          "marketCapRank": 180,
+          "perp": null
+        },
+        {
+          "id": "floki",
+          "symbol": "FLOKI",
+          "name": "FLOKI",
+          "image": "https://coin-images.coingecko.com/coins/images/16746/large/PNG_image.png?1696516318",
+          "marketCapRank": 183,
+          "perp": null
+        },
+        {
+          "id": "rollbit-coin",
+          "symbol": "RLB",
+          "name": "Rollbit Coin",
+          "image": "https://coin-images.coingecko.com/coins/images/24552/large/unziL6wO_400x400.jpg?1696523729",
+          "marketCapRank": 220,
+          "perp": null
+        },
+        {
+          "id": "decentraland",
+          "symbol": "MANA",
+          "name": "Decentraland",
+          "image": "https://coin-images.coingecko.com/coins/images/878/large/decentraland-mana.png?1696502010",
+          "marketCapRank": 230,
+          "perp": null
+        },
+        {
+          "id": "axie-infinity",
+          "symbol": "AXS",
+          "name": "Axie Infinity",
+          "image": "https://coin-images.coingecko.com/coins/images/13029/large/axie_infinity_logo.png?1696512817",
+          "marketCapRank": 238,
+          "perp": null
+        },
+        {
+          "id": "the-sandbox",
+          "symbol": "SAND",
+          "name": "The Sandbox",
+          "image": "https://coin-images.coingecko.com/coins/images/12129/large/sandbox_logo.jpg?1696511971",
+          "marketCapRank": 260,
+          "perp": null
+        },
+        {
+          "id": "immutable-x",
+          "symbol": "IMX",
+          "name": "Immutable",
+          "image": "https://coin-images.coingecko.com/coins/images/17233/large/immutableX-symbol-BLK-RGB.png?1696516787",
+          "marketCapRank": 314,
+          "perp": null
+        },
+        {
+          "id": "superfarm",
+          "symbol": "SUPER",
+          "name": "SuperVerse",
+          "image": "https://coin-images.coingecko.com/coins/images/14040/large/SV-Logo-200x200.png?1706880312",
+          "marketCapRank": 321,
+          "perp": null
+        }
+      ]
+    },
+    {
+      "id": "new-chains",
+      "name": "NEW CHAINS",
+      "description": "Layer-1 networks that launched or relaunched recently and still trade on their listing narrative.",
+      "source": {
+        "kind": "curated-list"
+      },
+      "assets": [
+        {
+          "id": "monad",
+          "symbol": "MON",
+          "name": "Monad",
+          "image": "https://coin-images.coingecko.com/coins/images/38927/large/mon.png?1766029057",
+          "marketCapRank": 153,
+          "perp": "MON"
+        },
+        {
+          "id": "sui",
+          "symbol": "SUI",
+          "name": "Sui",
+          "image": "https://coin-images.coingecko.com/coins/images/26375/large/sui-ocean-square.png?1727791290",
+          "marketCapRank": 33,
+          "perp": "SUI"
+        },
+        {
+          "id": "aptos",
+          "symbol": "APT",
+          "name": "Aptos",
+          "image": "https://coin-images.coingecko.com/coins/images/26455/large/Aptos-Network-Profile-Picture_%281%29.png?1788259511",
+          "marketCapRank": 115,
+          "perp": null
+        },
+        {
+          "id": "sei-network",
+          "symbol": "SEI",
+          "name": "Sei",
+          "image": "https://coin-images.coingecko.com/coins/images/28205/large/SEI_2x.png?1794394439",
+          "marketCapRank": 141,
+          "perp": null
+        },
+        {
+          "id": "berachain-bera",
+          "symbol": "BERA",
+          "name": "Berachain",
+          "image": "https://coin-images.coingecko.com/coins/images/25235/large/BERA.png?1738822008",
+          "marketCapRank": 596,
+          "perp": null
+        },
+        {
+          "id": "plasma",
+          "symbol": "XPL",
+          "name": "Plasma",
+          "image": "https://coin-images.coingecko.com/coins/images/66489/large/Plasma-symbol-green-1.png?1755142558",
+          "marketCapRank": 191,
+          "perp": "XPL"
+        },
+        {
+          "id": "megaeth",
+          "symbol": "MEGA",
+          "name": "MegaETH",
+          "image": "https://coin-images.coingecko.com/coins/images/69995/large/9fcb2fa4-b240-46e2-9016-c4f6101a139d.jpeg?1778485816",
+          "marketCapRank": 412,
+          "perp": "MEGA"
+        },
+        {
+          "id": "doublezero",
+          "symbol": "2Z",
+          "name": "DoubleZero",
+          "image": "https://coin-images.coingecko.com/coins/images/68339/large/Coingecko_-_PFP.png?1755694420",
+          "marketCapRank": 286,
+          "perp": "2Z"
+        },
+        {
+          "id": "initia",
+          "symbol": "INIT",
+          "name": "Initia",
+          "image": "https://coin-images.coingecko.com/coins/images/40138/large/initia_symbol_white.png?1745511525",
+          "marketCapRank": 421,
+          "perp": null
+        },
+        {
+          "id": "movement",
+          "symbol": "MOVE",
+          "name": "Movement",
+          "image": "https://coin-images.coingecko.com/coins/images/39345/large/movement-testnet-token.png?1721878759",
+          "marketCapRank": 751,
+          "perp": null
+        }
+      ]
+    },
+    {
+      "id": "decentralized-compute",
+      "name": "DECENTRALIZED COMPUTING",
+      "description": "GPU, storage, bandwidth and inference sold by machines, paid in tokens.",
+      "source": {
+        "kind": "curated-list"
+      },
+      "assets": [
+        {
+          "id": "render-token",
+          "symbol": "RENDER",
+          "name": "Render",
+          "image": "https://coin-images.coingecko.com/coins/images/11636/large/rndr.png?1696511529",
+          "marketCapRank": 87,
+          "perp": null
+        },
+        {
+          "id": "akash-network",
+          "symbol": "AKT",
+          "name": "Akash Network",
+          "image": "https://coin-images.coingecko.com/coins/images/12785/large/akash-logo.png?1696512580",
+          "marketCapRank": 214,
+          "perp": null
+        },
+        {
+          "id": "nosana",
+          "symbol": "NOS",
+          "name": "Nosana",
+          "image": "https://coin-images.coingecko.com/coins/images/22553/large/POfb_I4u_400x400.jpg?1696521873",
+          "marketCapRank": 539,
+          "perp": null
+        },
+        {
+          "id": "bittensor",
+          "symbol": "TAO",
+          "name": "Bittensor",
+          "image": "https://coin-images.coingecko.com/coins/images/28452/large/ARUsPeNQ_400x400.jpeg?1696527447",
+          "marketCapRank": 43,
+          "perp": "TAO"
+        },
+        {
+          "id": "aethir",
+          "symbol": "ATH",
+          "name": "Aethir",
+          "image": "https://coin-images.coingecko.com/coins/images/36179/large/logogram_circle_dark_green_vb_green_%281%29.png?1718232706",
+          "marketCapRank": 352,
+          "perp": null
+        },
+        {
+          "id": "golem",
+          "symbol": "GLM",
+          "name": "Golem",
+          "image": "https://coin-images.coingecko.com/coins/images/542/large/Golem_Submark_Positive_RGB.png?1696501761",
+          "marketCapRank": 272,
+          "perp": null
+        },
+        {
+          "id": "grass",
+          "symbol": "GRASS",
+          "name": "Grass",
+          "image": "https://coin-images.coingecko.com/coins/images/40094/large/Grass.jpg?1725697048",
+          "marketCapRank": 129,
+          "perp": null
+        },
+        {
+          "id": "internet-computer",
+          "symbol": "ICP",
+          "name": "Internet Computer",
+          "image": "https://coin-images.coingecko.com/coins/images/14495/large/Internet_Computer_logo.png?1696514180",
+          "marketCapRank": 69,
+          "perp": "ICP"
+        },
+        {
+          "id": "oasis-network",
+          "symbol": "ROSE",
+          "name": "Oasis",
+          "image": "https://coin-images.coingecko.com/coins/images/13162/large/200x200_%28Rounded%29.png?1743579893",
+          "marketCapRank": 533,
+          "perp": null
+        },
+        {
+          "id": "the-graph",
+          "symbol": "GRT",
+          "name": "The Graph",
+          "image": "https://coin-images.coingecko.com/coins/images/13397/large/Graph_Token.png?1696513159",
+          "marketCapRank": 166,
+          "perp": null
+        }
+      ]
+    },
+    {
+      "id": "tokenized-assets",
+      "name": "TOKENIZED ASSETS",
+      "description": "Gold, stocks, funds and treasuries as on-chain tokens.",
+      "source": {
+        "kind": "coingecko-category",
+        "category": "tokenized-products"
+      },
+      "assets": [
+        {
+          "id": "figure-heloc",
+          "symbol": "FIGR_HELOC",
+          "name": "Figure Heloc",
+          "image": "https://coin-images.coingecko.com/coins/images/68480/large/figure.png?1755863954",
+          "marketCapRank": 8,
+          "perp": null
+        },
+        {
+          "id": "kinesis-gold",
+          "symbol": "KAU",
+          "name": "Kinesis Gold",
+          "image": "https://coin-images.coingecko.com/coins/images/29788/large/kau-currency-ticker.png?1696528718",
+          "marketCapRank": 109,
+          "perp": null
+        },
+        {
+          "id": "nvidia-bstocks",
+          "symbol": "NVDAB",
+          "name": "NVIDIA (bStocks Tokenized Stock)",
+          "image": "https://coin-images.coingecko.com/coins/images/102173743/large/nvidia-tokenized-bStocks-nvdab.png?1781196662",
+          "marketCapRank": 145,
+          "perp": null
+        },
+        {
+          "id": "kinesis-silver",
+          "symbol": "KAG",
+          "name": "Kinesis Silver",
+          "image": "https://coin-images.coingecko.com/coins/images/29789/large/kag-currency-ticker.png?1696528719",
+          "marketCapRank": 167,
+          "perp": null
+        },
+        {
+          "id": "nvidia-xstock",
+          "symbol": "NVDAX",
+          "name": "NVIDIA xStock",
+          "image": "https://coin-images.coingecko.com/coins/images/55633/large/Ticker_NVDA__Company_Name_NVIDIA_Corp__size_200x200_2x.png?1746862704",
+          "marketCapRank": 192,
+          "perp": null
+        },
+        {
+          "id": "spacex-bstocks-tokenized-stock",
+          "symbol": "SPCXB",
+          "name": "SpaceX (bStocks Tokenized Stock)",
+          "image": "https://coin-images.coingecko.com/coins/images/102173888/large/bstocks_spacex.png?1781280362",
+          "marketCapRank": 195,
+          "perp": null
+        },
+        {
+          "id": "circle-internet-group-bstock",
+          "symbol": "CRCLB",
+          "name": "Circle Internet Group (bStocks Tokenized Stock)",
+          "image": "https://coin-images.coingecko.com/coins/images/102173742/large/circle-internet-group-tokenized-bStocks-crclb.png?1781196448",
+          "marketCapRank": 205,
+          "perp": null
+        },
+        {
+          "id": "tether-gold-tokens",
+          "symbol": "XAUT0",
+          "name": "Tether Gold Tokens",
+          "image": "https://coin-images.coingecko.com/coins/images/66560/large/XAUt0_Token_Icon_Gold.png?1749747942",
+          "marketCapRank": null,
+          "perp": null
+        },
+        {
+          "id": "circle-xstock",
+          "symbol": "CRCLX",
+          "name": "Circle xStock",
+          "image": "https://coin-images.coingecko.com/coins/images/66918/large/CRCLx.png?1751052233",
+          "marketCapRank": 223,
+          "perp": null
+        },
+        {
+          "id": "strategy-pp-variable-xstock",
+          "symbol": "STRCX",
+          "name": "Strategy PP Variable xStock",
+          "image": "https://coin-images.coingecko.com/coins/images/71033/large/Ticker_STRCx__Company_Name_Strategy_PP_Variable__size_200x200.png?1765380234",
+          "marketCapRank": 229,
+          "perp": null
+        }
+      ]
+    },
+    {
+      "id": "oracles",
+      "name": "ORACLES",
+      "description": "Price feeds, data networks and verifiable off-chain truth that every protocol settles on.",
+      "source": {
+        "kind": "coingecko-category",
+        "category": "oracle"
+      },
+      "assets": [
+        {
+          "id": "chainlink",
+          "symbol": "LINK",
+          "name": "Chainlink",
+          "image": "https://coin-images.coingecko.com/coins/images/877/large/Chainlink_Logo_500.png?1760023405",
+          "marketCapRank": 17,
+          "perp": "LINK"
+        },
+        {
+          "id": "pyth-network",
+          "symbol": "PYTH",
+          "name": "Pyth Network",
+          "image": "https://coin-images.coingecko.com/coins/images/31924/large/pyth.png?1701245725",
+          "marketCapRank": 109,
+          "perp": null
+        },
+        {
+          "id": "redstone-oracles",
+          "symbol": "RED",
+          "name": "RedStone",
+          "image": "https://coin-images.coingecko.com/coins/images/53640/large/RedStone_Logo_New_White.png?1740640919",
+          "marketCapRank": 403,
+          "perp": null
+        },
+        {
+          "id": "tellor",
+          "symbol": "TRB",
+          "name": "Tellor Tributes",
+          "image": "https://coin-images.coingecko.com/coins/images/9644/large/TRB-New_Logo.png?1737722143",
+          "marketCapRank": 466,
+          "perp": null
+        },
+        {
+          "id": "xyo-network",
+          "symbol": "XYO",
+          "name": "XYO Network",
+          "image": "https://coin-images.coingecko.com/coins/images/4519/large/XYO_Network-logo.png?1696505103",
+          "marketCapRank": 508,
+          "perp": null
+        },
+        {
+          "id": "api3",
+          "symbol": "API3",
+          "name": "Api3",
+          "image": "https://coin-images.coingecko.com/coins/images/13256/large/Api3-Token.png?1742439807",
+          "marketCapRank": 608,
+          "perp": null
+        },
+        {
+          "id": "band-protocol",
+          "symbol": "BAND",
+          "name": "Band",
+          "image": "https://coin-images.coingecko.com/coins/images/9545/large/Band_Token.png?1754368504",
+          "marketCapRank": 653,
+          "perp": null
+        },
+        {
+          "id": "uma",
+          "symbol": "UMA",
+          "name": "UMA",
+          "image": "https://coin-images.coingecko.com/coins/images/10951/large/UMA.png?1696510900",
+          "marketCapRank": 688,
+          "perp": null
+        },
+        {
+          "id": "apro",
+          "symbol": "AT",
+          "name": "Apro",
+          "image": "https://coin-images.coingecko.com/coins/images/70222/large/apro.png?1761119633",
+          "marketCapRank": 697,
+          "perp": null
+        },
+        {
+          "id": "dia-data",
+          "symbol": "DIA",
+          "name": "DIA",
+          "image": "https://coin-images.coingecko.com/coins/images/11955/large/Company_avatar_%28400x400%29.png?1772208217",
+          "marketCapRank": 910,
+          "perp": null
+        }
+      ]
+    },
+    {
+      "id": "layer-2",
+      "name": "LAYER 2",
+      "description": "Rollups and scaling networks that settle to a base chain and compete on fees, throughput and sequencing.",
+      "source": {
+        "kind": "coingecko-category",
+        "category": "layer-2"
+      },
+      "assets": [
+        {
+          "id": "mantle",
+          "symbol": "MNT",
+          "name": "Mantle",
+          "image": "https://coin-images.coingecko.com/coins/images/30980/large/MNT_Token_Logo.png?1765516974",
+          "marketCapRank": 73,
+          "perp": null
+        },
+        {
+          "id": "arbitrum",
+          "symbol": "ARB",
+          "name": "Arbitrum",
+          "image": "https://coin-images.coingecko.com/coins/images/16547/large/arb.jpg?1721358242",
+          "marketCapRank": 79,
+          "perp": "ARB"
+        },
+        {
+          "id": "polygon-ecosystem-token",
+          "symbol": "POL",
+          "name": "POL (ex-MATIC)",
+          "image": "https://coin-images.coingecko.com/coins/images/32440/large/pol.png?1759114181",
+          "marketCapRank": 82,
+          "perp": null
+        },
+        {
+          "id": "blockstack",
+          "symbol": "STX",
+          "name": "Stacks",
+          "image": "https://coin-images.coingecko.com/coins/images/2069/large/Stacks_Logo_png.png?1709979332",
+          "marketCapRank": 102,
+          "perp": null
+        },
+        {
+          "id": "starknet",
+          "symbol": "STRK",
+          "name": "Starknet",
+          "image": "https://coin-images.coingecko.com/coins/images/26433/large/starknet.png?1696525507",
+          "marketCapRank": 113,
+          "perp": "STRK"
+        },
+        {
+          "id": "optimism",
+          "symbol": "OP",
+          "name": "Optimism",
+          "image": "https://coin-images.coingecko.com/coins/images/25244/large/Token.png?1774456081",
+          "marketCapRank": 178,
+          "perp": null
+        },
+        {
+          "id": "zksync",
+          "symbol": "ZK",
+          "name": "ZKsync",
+          "image": "https://coin-images.coingecko.com/coins/images/38043/large/ZKTokenBlack.png?1718614502",
+          "marketCapRank": 301,
+          "perp": "ZK"
+        },
+        {
+          "id": "immutable-x",
+          "symbol": "IMX",
+          "name": "Immutable",
+          "image": "https://coin-images.coingecko.com/coins/images/17233/large/immutableX-symbol-BLK-RGB.png?1696516787",
+          "marketCapRank": 312,
+          "perp": null
+        },
+        {
+          "id": "linea",
+          "symbol": "LINEA",
+          "name": "Linea",
+          "image": "https://coin-images.coingecko.com/coins/images/68507/large/linea-logo.jpeg?1756025484",
+          "marketCapRank": 413,
+          "perp": null
+        },
+        {
+          "id": "soon-2",
+          "symbol": "SOON",
+          "name": "SOON",
+          "image": "https://coin-images.coingecko.com/coins/images/55124/large/red_2.PNG?1743843131",
+          "marketCapRank": 172,
+          "perp": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,562 @@
+@import 'tailwindcss';
+
+/* ------------------------------------------------------------------ tokens */
+@theme {
+  --color-bg: #050805;
+  --color-bg2: #09120b;
+  --color-surface: #0d1b11;
+  --color-surface2: #10241a;
+  --color-line: #1c3a26;
+  --color-line2: #27512f;
+  --color-ph: #39ff78;
+  --color-ph2: #16c95a;
+  --color-mute: #78a889;
+  --color-amber: #f5b942;
+  --color-red: #ff5555;
+  --color-ink: #d4ebdd;
+  --color-dim: #9fc0ab;
+
+  --font-mono: var(--font-plex), 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --font-display: var(--font-doto), 'Doto', var(--font-plex), monospace;
+
+  --shadow-glow: 0 0 6px rgba(57, 255, 120, 0.45), 0 0 18px rgba(57, 255, 120, 0.18);
+  --shadow-glow-amber: 0 0 6px rgba(245, 185, 66, 0.45), 0 0 18px rgba(245, 185, 66, 0.15);
+}
+
+/* ------------------------------------------------------------------ base */
+@layer base {
+  :root {
+    color-scheme: dark;
+    --crt-flicker: 1;
+  }
+  html {
+    background: var(--color-bg);
+    color: var(--color-ink);
+    font-family: var(--font-mono);
+    font-size: 15px;
+    -webkit-font-smoothing: antialiased;
+    scroll-padding-top: 64px;
+  }
+  body {
+    min-height: 100dvh;
+    overflow-x: hidden;
+    background: radial-gradient(ellipse at 50% 0%, rgba(22, 201, 90, 0.07), transparent 55%), var(--color-bg);
+  }
+  ::selection {
+    background: var(--color-ph);
+    color: var(--color-bg);
+  }
+  * {
+    border-color: var(--color-line);
+  }
+  a {
+    color: inherit;
+  }
+  button,
+  input,
+  select,
+  textarea {
+    font: inherit;
+    color: inherit;
+  }
+  input,
+  select,
+  textarea {
+    background: var(--color-bg);
+    border: 1px solid var(--color-line2);
+    padding: 0.4rem 0.6rem;
+    outline: none;
+    border-radius: 0;
+  }
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible,
+  button:focus-visible,
+  a:focus-visible {
+    outline: 1px solid var(--color-ph);
+    outline-offset: 1px;
+  }
+  input::placeholder,
+  textarea::placeholder {
+    color: var(--color-mute);
+    opacity: 0.7;
+  }
+  select option {
+    background: var(--color-surface);
+  }
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: var(--color-bg2);
+  }
+  ::-webkit-scrollbar-thumb {
+    background: var(--color-line2);
+    border: 1px solid var(--color-bg);
+  }
+  table {
+    border-collapse: collapse;
+  }
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+  kbd {
+    border: 1px solid var(--color-line2);
+    padding: 0 0.35em;
+    font-size: 0.8em;
+    color: var(--color-dim);
+  }
+}
+
+/* ------------------------------------------------------------------ components */
+@layer components {
+  /* The CRT: scanlines + vignette + a faint phosphor bloom, fixed over everything, never catching the pointer. */
+  .crt::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    z-index: 60;
+    pointer-events: none;
+    background: repeating-linear-gradient(to bottom, rgba(0, 0, 0, 0) 0px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0.16) 3px, rgba(0, 0, 0, 0) 4px);
+    mix-blend-mode: multiply;
+  }
+  .crt::after {
+    content: '';
+    position: fixed;
+    inset: 0;
+    z-index: 61;
+    pointer-events: none;
+    background: radial-gradient(ellipse at center, transparent 55%, rgba(0, 0, 0, 0.55) 100%);
+  }
+
+  .frame {
+    position: relative;
+    border: 1px solid var(--color-line2);
+    background: color-mix(in srgb, var(--color-surface) 82%, transparent);
+  }
+  .frame::before,
+  .frame::after {
+    content: '';
+    position: absolute;
+    width: 8px;
+    height: 8px;
+    border-color: var(--color-ph2);
+    border-style: solid;
+    pointer-events: none;
+  }
+  .frame::before {
+    top: -1px;
+    left: -1px;
+    border-width: 1px 0 0 1px;
+  }
+  .frame::after {
+    bottom: -1px;
+    right: -1px;
+    border-width: 0 1px 1px 0;
+  }
+  .frame-head {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.4rem 0.75rem;
+    border-bottom: 1px solid var(--color-line);
+    font-size: 0.7rem;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--color-mute);
+    background: color-mix(in srgb, var(--color-bg2) 70%, transparent);
+  }
+  .frame-head b {
+    color: var(--color-ph);
+    font-weight: 600;
+  }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    min-height: 2.5rem;
+    padding: 0.5rem 1.1rem;
+    border: 1px solid var(--color-ph2);
+    color: var(--color-ph);
+    font-size: 0.8rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    white-space: nowrap;
+    background: transparent;
+    transition:
+      background-color 120ms linear,
+      color 120ms linear,
+      box-shadow 120ms linear;
+    cursor: pointer;
+  }
+  .btn::before {
+    content: '[';
+    color: var(--color-mute);
+  }
+  .btn::after {
+    content: ']';
+    color: var(--color-mute);
+  }
+  .btn:hover {
+    background: rgba(57, 255, 120, 0.08);
+    box-shadow: var(--shadow-glow);
+  }
+  .btn:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+    box-shadow: none;
+  }
+  .btn-solid {
+    background: var(--color-ph);
+    color: var(--color-bg);
+    font-weight: 600;
+  }
+  .btn-solid::before,
+  .btn-solid::after {
+    color: var(--color-bg);
+  }
+  .btn-solid:hover {
+    background: var(--color-ph);
+    box-shadow: var(--shadow-glow);
+  }
+  .btn-amber {
+    border-color: var(--color-amber);
+    color: var(--color-amber);
+  }
+  .btn-amber:hover {
+    background: rgba(245, 185, 66, 0.08);
+    box-shadow: var(--shadow-glow-amber);
+  }
+  .btn-red {
+    border-color: var(--color-red);
+    color: var(--color-red);
+  }
+  .btn-red:hover {
+    background: rgba(255, 85, 85, 0.08);
+    box-shadow: none;
+  }
+  .btn-sm {
+    min-height: 1.9rem;
+    padding: 0.2rem 0.6rem;
+    font-size: 0.68rem;
+  }
+
+  .led {
+    display: inline-block;
+    width: 7px;
+    height: 7px;
+    background: var(--color-ph);
+    box-shadow: 0 0 6px var(--color-ph);
+  }
+  .led-amber {
+    background: var(--color-amber);
+    box-shadow: 0 0 6px var(--color-amber);
+  }
+  .led-red {
+    background: var(--color-red);
+    box-shadow: 0 0 6px var(--color-red);
+  }
+  .led-off {
+    background: var(--color-line2);
+    box-shadow: none;
+  }
+
+  .glow {
+    text-shadow: var(--shadow-glow);
+  }
+  .label {
+    font-size: 0.68rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--color-mute);
+  }
+  .tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    padding: 0.1rem 0.45rem;
+    border: 1px solid var(--color-line2);
+    font-size: 0.66rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--color-dim);
+    white-space: nowrap;
+  }
+  .tag-ph {
+    border-color: var(--color-ph2);
+    color: var(--color-ph);
+  }
+  .tag-amber {
+    border-color: var(--color-amber);
+    color: var(--color-amber);
+  }
+  .tag-red {
+    border-color: var(--color-red);
+    color: var(--color-red);
+  }
+
+  .cursor::after {
+    content: '▮';
+    margin-left: 0.15em;
+    color: var(--color-ph);
+    animation: blink 1s steps(2, start) infinite;
+  }
+  .display {
+    font-family: var(--font-display);
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    line-height: 0.95;
+  }
+  .grid-bg {
+    background-image:
+      linear-gradient(rgba(22, 201, 90, 0.08) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(22, 201, 90, 0.08) 1px, transparent 1px);
+    background-size: 40px 40px;
+  }
+  .ruled {
+    background-image: linear-gradient(rgba(22, 201, 90, 0.06) 1px, transparent 1px);
+    background-size: 100% 1.6rem;
+  }
+  .num {
+    font-variant-numeric: tabular-nums;
+  }
+  .up {
+    color: var(--color-ph);
+  }
+  .down {
+    color: var(--color-red);
+  }
+  .flat {
+    color: var(--color-dim);
+  }
+
+  /* data table */
+  .tbl {
+    width: 100%;
+    font-size: 0.78rem;
+  }
+  .tbl th {
+    text-align: left;
+    font-weight: 500;
+    font-size: 0.64rem;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--color-mute);
+    padding: 0.45rem 0.6rem;
+    border-bottom: 1px solid var(--color-line);
+    white-space: nowrap;
+  }
+  .tbl td {
+    padding: 0.42rem 0.6rem;
+    border-bottom: 1px solid color-mix(in srgb, var(--color-line) 60%, transparent);
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+  }
+  .tbl tr:hover td {
+    background: rgba(57, 255, 120, 0.04);
+  }
+  .tbl .r {
+    text-align: right;
+  }
+
+  /* bar meter */
+  .meter {
+    position: relative;
+    height: 6px;
+    background: var(--color-line);
+  }
+  .meter > i {
+    position: absolute;
+    inset: 0 auto 0 0;
+    background: var(--color-ph);
+    transition: width 600ms cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+  .meter-amber > i {
+    background: var(--color-amber);
+  }
+  .meter-red > i {
+    background: var(--color-red);
+  }
+
+  /* reveal: hidden only once the motion controller is on (data-motion on <html>) */
+  [data-motion='on'] [data-reveal] {
+    opacity: 0;
+    transform: translateY(14px);
+    transition:
+      opacity 700ms cubic-bezier(0.2, 0.8, 0.2, 1),
+      transform 700ms cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+  [data-motion='on'] [data-reveal][data-in='1'] {
+    opacity: 1;
+    transform: none;
+  }
+  /* wipe: a mask, not clip-path — a fully clipped element never intersects, so the observer would never reveal it */
+  [data-motion='on'] [data-reveal='wipe'] {
+    transform: none;
+    mask-image: linear-gradient(#000, #000);
+    mask-repeat: no-repeat;
+    mask-size: 0% 100%;
+    transition:
+      opacity 80ms linear,
+      mask-size 900ms cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+  [data-motion='on'] [data-reveal='wipe'][data-in='1'] {
+    mask-size: 100% 100%;
+  }
+
+  .marquee {
+    display: flex;
+    width: max-content;
+    animation: marquee 60s linear infinite;
+  }
+  .marquee:hover {
+    animation-play-state: paused;
+  }
+
+  .typed-line {
+    overflow: hidden;
+    white-space: nowrap;
+  }
+
+  .scan-sweep {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: linear-gradient(to bottom, transparent 0%, rgba(57, 255, 120, 0.06) 48%, rgba(57, 255, 120, 0.12) 50%, rgba(57, 255, 120, 0.06) 52%, transparent 100%);
+    background-size: 100% 220%;
+    animation: sweep 7s linear infinite;
+  }
+  .flicker {
+    animation: flicker 4s steps(1, end) infinite;
+  }
+  .pulse-led {
+    animation: pulse 1.6s ease-in-out infinite;
+  }
+  .window-in {
+    animation: windowIn 360ms cubic-bezier(0.2, 0.9, 0.2, 1) both;
+  }
+}
+
+/* ------------------------------------------------------------------ keyframes */
+@keyframes blink {
+  to {
+    visibility: hidden;
+  }
+}
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+@keyframes sweep {
+  from {
+    background-position: 0 -120%;
+  }
+  to {
+    background-position: 0 120%;
+  }
+}
+@keyframes flicker {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  7% {
+    opacity: 0.93;
+  }
+  8% {
+    opacity: 1;
+  }
+  53% {
+    opacity: 0.96;
+  }
+  54% {
+    opacity: 1;
+  }
+}
+@keyframes pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.35;
+  }
+}
+@keyframes windowIn {
+  from {
+    opacity: 0;
+    transform: scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes radarSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee,
+  .scan-sweep,
+  .flicker,
+  .pulse-led,
+  .window-in,
+  .cursor::after {
+    animation: none !important;
+  }
+  [data-motion='on'] [data-reveal] {
+    opacity: 1 !important;
+    transform: none !important;
+    clip-path: none !important;
+    transition: none !important;
+  }
+}
+
+/* Index markets: a figure flashes once when it changes (remounted by key), tinted by direction. */
+@layer components {
+  .flash-up {
+    animation: flashUp 0.9s ease-out;
+  }
+  .flash-down {
+    animation: flashDown 0.9s ease-out;
+  }
+}
+
+@keyframes flashUp {
+  from {
+    background-color: rgba(57, 255, 120, 0.35);
+    color: #d4ebdd;
+  }
+  to {
+    background-color: transparent;
+  }
+}
+
+@keyframes flashDown {
+  from {
+    background-color: rgba(255, 85, 85, 0.35);
+    color: #d4ebdd;
+  }
+  to {
+    background-color: transparent;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .flash-up,
+  .flash-down {
+    animation: none !important;
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "nextjs",
+  "installCommand": "pnpm install --frozen-lockfile",
+  "buildCommand": "pnpm build",
+  "build": {
+    "env": {
+      "NEXT_PUBLIC_SITE_URL": "https://www.narveos.fun",
+      "NEXT_PUBLIC_NAVREOS_EXECUTION": "pacifica"
+    }
+  },
+  "crons": [
+    {
+      "path": "/api/index-markets/tick",
+      "schedule": "0 0 * * *"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "name": "navreos",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "NAVREOS: AI narrative intelligence and perpetual trading terminal on Solana. Decode the narrative. Trade the momentum.",
+  "packageManager": "pnpm@9.15.9",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "dev": "next dev -p 38400",
+    "build": "next build",
+    "start": "next start -p 38410",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "check": "pnpm typecheck && pnpm lint && pnpm test",
+    "verify": "pnpm check && pnpm build",
+    "brand": "node scripts/brand.mjs",
+    "shot": "node scripts/shot.mjs",
+    "flow": "node scripts/flow.mjs",
+    "curate:narratives": "node scripts/curate-narratives.mjs",
+    "sample:record": "node scripts/record-sample.mjs",
+    "token:ca": "node scripts/token-ca.mts",
+    "ship": "node scripts/ship.mjs",
+    "verify:pacifica": "vitest run --config vitest.live.config.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.20.0",
+    "@vercel/blob": "^2.9.0",
+    "@wallet-standard/app": "1.1.1",
+    "@wallet-standard/base": "1.1.1",
+    "@wallet-standard/features": "1.1.1",
+    "clsx": "2.1.1",
+    "framer-motion": "14.14.0",
+    "lightweight-charts": "5.4.0",
+    "lucide-react": "1.87.0",
+    "next": "16.4.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "server-only": "0.0.1",
+    "zod": "4.6.7",
+    "zustand": "5.1.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "4.3.5",
+    "@types/node": "24.19.2",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "eslint": "10.16.0",
+    "eslint-config-next": "16.4.6",
+    "postcss": "8.5.32",
+    "sharp": "0.35.6",
+    "tailwindcss": "4.3.5",
+    "typescript": "5.9.3",
+    "vitest": "5.1.2"
+  },
+  "pnpm": {
+    "overrides": {
+      "@types/react": "19.3.3",
+      "@types/react-dom": "19.3.0"
+    },
+    "onlyBuiltDependencies": [
+      "sharp",
+      "esbuild",
+      "unrs-resolver"
+    ]
+  }
+}

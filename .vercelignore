@@ -1,0 +1,16 @@
+# Vercel's ignore file replaces .gitignore for the upload: every folder pattern is anchored to the root so that
+# nothing under src/app with the same name is dropped (a bare "docs" would remove the /docs route).
+/node_modules
+/.next
+/.next-*
+/out
+/shots
+/shots-*
+/.navreos
+/.vercel
+/tests
+/brand-source.png
+.env*
+*.tsbuildinfo
+next-env.d.ts
+/marketing
